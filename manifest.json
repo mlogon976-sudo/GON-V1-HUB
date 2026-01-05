@@ -1,0 +1,28 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "§cOnly works with Patched Minecraft\n§8- An enchanced vanilla shader for Minecraft!\nbuild-15-android-fix3 \n§o§7MCBE 1.20.80-1.21+§r \n§3https://github.com/devendrn/newb-x-mcbe/\n§6Modify by Mrwang2408",
+        "name": "Newb X Legacy[1.20.81]fix3",
+        "uuid": "B860603A-CFF4-3BF8-4CC7-72776B68EA44",
+        "version": [1, 20, 81],
+        "min_engine_version": [1, 19, 60]
+    },
+    "modules": [
+        {
+            "description": "Legacy port of Newb Shader for Renderdragon",
+            "type": "resources",
+            "uuid": "900f3d8b-37b4-465f-8f56-941687e36c35",
+            "version": [0, 15, 0]
+        }
+    ],
+    "subpacks": [
+		{"folder_name": "night_vision", "name": "Night vision", "memory_tier": 1},
+		{"folder_name": "no_anim", "name": "No wave, No fog, No animation", "memory_tier": 1},
+        {"folder_name": "no_fog", "name": "No fog", "memory_tier": 1},
+        {"folder_name": "default", "name": "Default", "memory_tier": 1}
+     ],
+    "metadata": {
+        "authors": ["devendrn","Mrwang2408"],
+        "url": "https://github.com/devendrn/newb-x-mcbe/"
+    }
+}
